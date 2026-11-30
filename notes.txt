@@ -1,0 +1,3 @@
+clone is used to clone/add repository to your local Desktop.
+This can be done by Desktop Github rather than using the command line editor.
+A commit is where you save a change to the repository at a given time.
